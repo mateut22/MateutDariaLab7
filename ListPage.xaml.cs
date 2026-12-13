@@ -59,7 +59,7 @@ public partial class ListPage : ContentPage, IQueryAttributable
     {
         var slist = (ShopList)BindingContext;
 
-        // o listă nouă, nesalvată (ID = 0), nu există încă în baza de date
+        // o listă nouă, nesalvată (ID = 0), nu există încă în baza de date.
         if (slist.ID != 0)
         {
             bool confirm = await DisplayAlertAsync("Confirmare",
